@@ -1,0 +1,17 @@
+[general]
+name=Processing History Exporter
+description=Processing History Exporter is a QGIS plugin that exports the Processing history stored by QGIS into either:
+- a CSV table with `date`, `operation`, `input layers`, and `output layers`, or
+- a structured JSON file.
+version=1.0.0
+qgisMinimumVersion=3.24
+author=Alexandre Bonin
+email=None
+homepage=
+tracker=
+repository=
+category=Plugins
+icon=icon.svg
+tags=processing,history,export,json,text
+experimental=False
+deprecated=False
